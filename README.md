@@ -12,7 +12,7 @@ From bare-metal LED blinking to FreeRTOS tasks, queues, mutexes and semaphores o
 Learn real-time scheduling and safe resource sharing on a microcontroller.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=1a392997)
 
 `Bare metal` → `FreeRTOS tasks` → `Queues` → `Mutex` → `Semaphores`
 
@@ -45,7 +45,7 @@ Du clignotement de LED en bare-metal aux tâches, files, mutex et sémaphores Fr
 Apprendre l'ordonnancement temps réel et le partage sûr des ressources sur microcontrôleur.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=1a392997)
 
 `Bare metal` → `FreeRTOS tasks` → `Queues` → `Mutex` → `Semaphores`
 
